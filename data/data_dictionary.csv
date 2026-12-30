@@ -1,0 +1,25 @@
+variable,meaning,source_or_field_as_reported
+Participant.ID,Participant linkage key,Private export
+Latest_Diet_Date,Last available dietary assessment,04_survival_and_covariates
+event,Incident psoriasis indicator,04_survival_and_covariates
+survival.time,Follow-up in years,04_survival_and_covariates
+general.PDI,Overall plant-based diet index,03_diet_quality_indices
+hPDI,Healthy plant-based diet index,03_diet_quality_indices
+uPDI,Unhealthy plant-based diet index,03_diet_quality_indices
+PRS.tertile,Psoriasis polygenic risk tertile,04_survival_and_covariates
+Age.group,Recruitment age category,04_survival_and_covariates
+IMD.quartile,Deprivation quartile,04_survival_and_covariates
+MET.Quintiles,Physical activity quintile,04_survival_and_covariates
+AQI.Category,Air quality category,04_survival_and_covariates
+BMI.Category,Body mass index category,04_survival_and_covariates
+multimorbidity,Comorbidity measure,01_data_preparation
+BMI,Body mass index in kg/m2,Check S11 against the BMI export
+Glucose,mmol/L,S11 30740
+HbA1c,mmol/mol,S11 30750
+ALT,U/L,S11 30620
+GGT,U/L,S11 30730
+Urate,umol/L,S11 30880
+CRP,mg/L,S11 30710
+LDL,Direct LDL cholesterol in mmol/L,S11 30780
+Triglycerides,mmol/L,S11 30870
+Vitamin D,nmol/L,S11 30890
